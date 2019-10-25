@@ -1,3 +1,4 @@
+Meet at ATEC
 
 4:00: Discussed ways in how our code would merge
 
@@ -7,5 +8,5 @@
 
 5:50: Coding the XML pages for the UI
 
-6:00: Went home 
+6:00: Group went home 
 
