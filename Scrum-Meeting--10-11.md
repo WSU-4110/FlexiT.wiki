@@ -9,4 +9,4 @@ Meet at ATEC
 
 7:00: Coding our first few lines of code for the project 
 
-7:10: Went home 
+7:10: Group went home 
