@@ -12,17 +12,17 @@
 4. Create database to store user profile info
 5. Store user profile info into database
 
-#Cypres
+# Cypres
 ### User Stories
 
 ### Tasks
 
-#Nicole
+# Nicole
 ### User Stories
 
 ### Tasks
 
-#Refath
+# Refath
 ### User Stories
 
 ### Tasks
