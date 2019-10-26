@@ -22,8 +22,13 @@
 
 # Nicole
 ### User Stories
+1. As a FlexiT User, I want to have the option of unweighted and weighted workouts.
+2. As a FlexiT User, I want to be provided with YouTube videos of unweighted/weighted workout options.
 
 ### Tasks
+1. Design a page of user's to select between unweighted and weighted options.
+2. Connect to Google API to play YouTube videos.
+3. Display YouTube video workout options in unweighted and weighted options menu.
 
 # Minhajul
 ### User Stories
