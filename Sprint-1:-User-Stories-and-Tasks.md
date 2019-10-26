@@ -27,13 +27,12 @@
 
 ### Tasks
 1. Show the user a list of gyms
-2. Confirm the gym is 1-100 miles within the user’s radius
-3. Track the user’s location
-4. Get the users current location
-5. Allow the user to find click on their current location
-6. Show the user the distance of their target gym
-7. Track the user’s current location
-8. Confirm the location of the gym the user wants to commute to 
+2. Track the user’s location
+3. Get the users current location
+4. Allow the user to find click on their current location
+5. Show the user the distance of their target gym
+6. Track the user’s current location
+7. Confirm the location of the gym the user wants to commute to 
 
 ## Team Capacity 
 ### Hamza: 
