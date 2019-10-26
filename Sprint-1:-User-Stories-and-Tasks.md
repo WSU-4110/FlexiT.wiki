@@ -20,7 +20,27 @@
 
 ### Tasks
 
-# Refath
+# Minhajul
 ### User Stories
+1. As a Flexit user, I want to be able use a map  so I can find gyms near my locality
+2. As a Flexit user, I want to know the commuting distance and commuting time for gyms on the map so I can see which gyms are the fastest and closest for commuting.
 
 ### Tasks
+1. Show the user a list of gyms
+2. Confirm the gym is 1-100 miles within the user’s radius
+3. Track the user’s location
+4. Get the users current location
+5. Allow the user to find click on their current location
+6. Show the user the distance of their target gym
+7. Track the user’s current location
+8. Confirm the location of the gym the user wants to commute to 
+
+## Team Capacity 
+### Hamza: 
+5 Hours outside of class on weekly schedule
+### Cypress: 
+3 hours outside of class on weekly schedule
+### Minhajul: 
+6 hours outside of class on weekly schedule
+### Nicole: 
+4 hours outside of class on weekly schedule 
