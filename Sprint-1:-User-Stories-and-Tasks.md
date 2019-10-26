@@ -9,7 +9,6 @@
 2. Create login UI
 3. Create registration UI
 4. Create database to store user profile info
-5. Store user profile info into database
 
 # Cypres
 ### User Stories
