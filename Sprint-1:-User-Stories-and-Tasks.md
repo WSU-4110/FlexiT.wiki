@@ -12,8 +12,13 @@
 
 # Cypres
 ### User Stories
-
+1. As a Flexit User, I want to keep track of my progress using the app and have my progress saved when I re-enter the application.
+2. As a FlexIt User, I want to be able to have a list of healthy and nutritious options provided for me. 
+ 
 ### Tasks
+1. Design a page for user created content adding clickable and editable textboxes.
+2. Make ability to save information the user inputs when re-entering the app.
+3. Look up and record information and sites that are supported and tailored to nutrition. 
 
 # Nicole
 ### User Stories
