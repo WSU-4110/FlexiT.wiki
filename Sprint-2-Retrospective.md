@@ -11,7 +11,7 @@ The feedback from Sprint 1 has really helped.
 
 Possible needed improvements?
 
-Like Spring 1, managing time to work on the project can be improved. 
+Like Sprint 1, managing time to work on the project can be improved. 
 
 
 Final Thoughts
