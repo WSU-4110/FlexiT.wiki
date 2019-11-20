@@ -23,12 +23,13 @@
 
 # Nicole
 ### User Stories
-1. As a FlexiT User, I want to have the option of unweighted and weighted workouts.
-2. As a FlexiT User, I want to be provided with a picture and description of unweighted/weighted workout options.
+1. As a FlexiT User, I want to have the option to play music.
+2. As a FlexiT User, I want to be provided with quality sounding music from a music player.
 
 ### Tasks
-1. Design a page of user's to select between unweighted and weighted options.
-2. Display appropriate pictures and descriptions workout options in unweighted and weighted options menu.
+1. Design a page for user's to select a music option
+2. Display a working music player on the music option page.
+3. Updated workout option page.
 
 # Minhajul
 ### User Stories
