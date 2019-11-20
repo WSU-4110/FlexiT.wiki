@@ -1,14 +1,15 @@
 # Hamza
 ### User Stories
-1. As a FlexiT user, I want to be able to register with my email and create a profile, so that I can use the FlexiT application
-2. As a FlexiT user, I need to be able create a profile, so that I will have my own profile in the app.
-3. As a FlexiT user, I need to be able to login, so that I can use the FlexiT application for working out
+1. As a FlexiT user, I should see a "Quote of the Day" when I first log in.
+2. As a FlexiT user, I need to be able to rate workouts that are posted.
 
 ### Tasks
-1. Connect to Firebase API
-2. Create login UI
-3. Create registration UI
-4. Create database to store user profile info
+1. Store a list of quotes from a text file into an array
+2. Set up UI for "Quote of the day". 
+3. Set up firebase database to store ratings
+4. Create heart button
+5. Ensure on click heart button, item gets stored in the database.
+
 
 # Cypres
 ### User Stories
