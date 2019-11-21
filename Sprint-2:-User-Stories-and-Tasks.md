@@ -1,3 +1,16 @@
+# Minhajul
+### User Stories
+1. As a FlexiT user, I should calculate my BMI through the app so I can see what my BMI is.
+2. As a FlexiT user, I should have a stopwatch and countdown watch to keep track of time in the gym .
+
+### Tasks
+1. Use a lot of animation libraries
+2. Use stop, and continue functions for time
+3. Allow animation to flow with time the user enters
+4. Create data entry such as weight height and age for the BMI
+5. Calculate the BMI through the BMI formula
+
+
 # Hamza
 ### User Stories
 1. As a FlexiT user, I should see a "Quote of the Day" when I first log in.
