@@ -5,3 +5,6 @@ Welcome to the FlexiT wiki!
 
 # Sprint 2
 **Primary Goal:** The primary goal of this sprint was to build upon the previous feature and improve on the User interface. Moreso, our goal was to get everything up and running functionally on a single computer. 
+
+# Sprint 3
+**Primary Goal:** The primary goal of this sprint was to prepare all the deliverable and ensure that proper coding convention is used throughout the app. Additionally, we also had to implement design patterns which we learned in class. 
