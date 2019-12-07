@@ -1,4 +1,4 @@
-Sprint 2 Retrospective
+Sprint 3 Retrospective
 
 Retrospective meeting held to discuss and look back upon the everything done from Sprint 3. The overall sprint goal was a success and the addition to our code was made on time. This retrospective takes the groups thought and opinions on Sprint 3 and analyzes them for what went well and what needs to be improved. The following are the results of the discussion:
 
