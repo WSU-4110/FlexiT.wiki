@@ -36,7 +36,7 @@
 * We discussed what we could do better for Sprint 2 
 * Fixed up what we could and did mock presentation. 
 
-# Sprint 1
+# Sprint 2
 
 10/30/19: 30 minute meeting after class
 * Consistent issues with the map functionality, we decided to put that feature on hold
@@ -46,8 +46,25 @@
 * Minhajul - do BMI and countdown watch 
 * Cypres - add save functionality to goals
 
-10/4/19 - 10/20/19: WhatsApp 
+11/4/19 - 10/19/19: WhatsApp 
 * for this period the group did all collaboration through WhatsApp. 
 * everything is running smoothly, fixed all the merge issues present during Sprint 1. 
 * Hamza taught the group how to use github properly so as not to erase any existing files or rewrite the entire repo. 
 * Discussed what type of architecture style that we learned in class we should implement. The group decided to use a event-based architecture. 
+
+11/20/19: Meeting for 2 hrs before Sprint 2 demo
+* we got together to do a test run and ensure that we work out all the kinks with the login and register.
+* had good laughs and talked about how much it was easier in Sprint 2 now that we were able to get familiar with Android Studio 
+* discussed plans for the final sprint, talked about plans to scrap the map functionality. 
+
+# Sprint 3
+
+11/25/19: 30 minute meeting after class
+* discussed design pattern implementation for Sprint 3
+* we came to decision to do adapter style. 
+* Minhajul wants to implement more features this sprint revolving around 
+
+12/01/19: 2 hr meeting
+* prepare deleiverables for sprint 3.
+* made sure there were no merging issues.
+
