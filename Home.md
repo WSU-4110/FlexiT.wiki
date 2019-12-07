@@ -1,5 +1,7 @@
 Welcome to the FlexiT wiki!
 
+View [Scrum meetings](https://github.com/WSU-4110/FlexiT/wiki/Scrum-Meetings)
+
 # Sprint 1
 **Primary Goal:** The primary goal of this sprint is to establish the users into the application and have the general layout of the application built.
 
