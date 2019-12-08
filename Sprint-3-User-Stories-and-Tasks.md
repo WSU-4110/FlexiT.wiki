@@ -1,12 +1,12 @@
 # Minhajul
 ### User Stories
-As a FlexiT user, want to read and update my info and delete my profile
-As a FlexiT user,I want to listen to multiple songs
+1. As a FlexiT user, want to read and update my info and delete my profile
+2. As a FlexiT user,I want to listen to multiple songs
 ### Tasks
 Use firebase
-Implement crud operations
-use an ArrayList for music
-download many songs
+1. Implement crud operations
+2. use an ArrayList for music
+3. download many songs
 
 # Cypres
 
